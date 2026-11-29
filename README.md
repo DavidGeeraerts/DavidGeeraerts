@@ -1,6 +1,6 @@
 ![Header](./github-header-image.png)
 
-## Scientific Computing wizard; GIS guru; Lord of the CAL (Computer Applications Lab for Scientific Computing); Maestro of Antiquated Technology; Sliding Tile Puzzle Master; Gremlin Hunter.
+## Scientific Computing wizard; Synthesist extraordinaire ; GIS guru; Lord of the CAL (Computer Applications Lab for Scientific Computing); Maestro of Antiquated Technology; Sliding Tile Puzzle Master; Gremlin Hunter.
 
 ### Skills
 
