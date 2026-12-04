@@ -5,7 +5,7 @@
 ### Skills
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=windows,linux,powershell,bash,r,vscode,github,git,md" height="44" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=ai,windows,linux,powershell,bash,r,vscode,github,git,md,regex" height="44" alt="Tech Stack" />
   &nbsp;
   <img src="https://131335021.cdn6.editmysite.com/uploads/1/3/1/3/131335021/s815253891256106552_p63_i5_w3150.png" height="44" alt="Quarto" />
 </p>
